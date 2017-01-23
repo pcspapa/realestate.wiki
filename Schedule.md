@@ -13,4 +13,5 @@
     * local-infile=1
     * secure-file-priv=/Users/cspark/Documents/realestate
 * import csv file
-    *  LOAD DATA INFILE "file_path" INTO TABLE database_name.table_name FIELDS TERMINATED BY "|";
+    * iconv -c -f cp949 -t utf-8 build_seoul.txt > build_seoul_utf8.txt
+    * LOAD DATA INFILE "file_path" INTO TABLE database_name.table_name FIELDS TERMINATED BY "|";
